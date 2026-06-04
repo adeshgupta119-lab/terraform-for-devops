@@ -1,0 +1,10 @@
+# Example Terraform variable values for this deployment.
+# Copy this to terraform.tfvars and update the SSH key path for your local machine.
+#
+# For Windows, use a path like:
+#   ssh_key_path = "C:/Users/Adesh/.ssh/id_rsa.pub"
+#
+# For macOS/Linux, use a path like:
+#   ssh_key_path = "~/.ssh/id_rsa.pub"
+
+ssh_key_path = "C:/Users/Adesh/.ssh/id_rsa.pub"
